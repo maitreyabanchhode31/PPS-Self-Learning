@@ -20,7 +20,7 @@ Understand Git and GitHub version control.
 🛠️ Technologies Used
 C Programming
 Git
-GitHub : https://github.com/Ayush1046
+GitHub : https://github.com/maitreyabanchhode31/PPS-Self-Learning
 AI-assisted debugging
 
 
